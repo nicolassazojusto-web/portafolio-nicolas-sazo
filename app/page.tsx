@@ -117,7 +117,7 @@ const proyectosDestacados = [
     titulo: "Segmentación climática mediante K-Means",
     descripcion:
       "Aplicación de aprendizaje no supervisado para agrupar días de Melbourne según su temperatura máxima y humedad registrada a las 15:00 horas. Se evaluaron diferentes valores de K y semillas aleatorias para seleccionar una segmentación estable e interpretable.",
-    imagen: "/images/proyectos/cluster.png",
+    imagen: "/images/proyectos/Cluster.png",
     alt: "Visualización de clusters climáticos generados con K-Means",
     resultado:
       "El modelo identificó tres perfiles: días fríos y húmedos, días templados con humedad media y días calurosos y secos.",
@@ -402,7 +402,7 @@ export default function Home() {
                 </div>
 
                 <div className="rounded-xl border border-orange-500/15 bg-[#0b0704] p-4 transition hover:border-orange-500/35">
-                  <p className="text-xl font-bold text-orange-400">B1</p>
+                  <p className="text-xl font-bold text-orange-400">B2</p>
 
                   <p className="mt-1 text-xs text-stone-500">
                     Nivel de inglés
